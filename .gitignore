@@ -1,0 +1,11 @@
+# Python 
+venv
+venv/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# MacOS metadata
+.DS_Store
+
